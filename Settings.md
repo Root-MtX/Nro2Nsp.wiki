@@ -15,14 +15,14 @@ If this is in enabled then the Nca, Exefs, Romfs, and control data will be saved
 ## Set Key Generation :
 This allows you to change the key generation used to build the nsp, this will also dictate which master keys are required in you keys file. Lower key generations will work on higher firmwares but higher key generations will not work on lower firmwares 
 
-Keygen 1 (1.0.0 - 2.3.0) - Masterkey 0
-Keygen 2 (3.0.0)         - Masterkey 1
-Keygen 3 (3.0.1 - 3.0.2) - Masterkey 2
-Keygen 4 (4.0.0 - 4.1.0) - Masterkey 3
-Keygen 5 (5.0.0 - 5.1.0) - Masterkey 4
-Keygen 6 (6.0.0 - 6.1.0) - Masterkey 5
-Keygen 7 (6.2.0)         - Masterkey 6
-Keygen 8 (7.0.0 - 7.0.1) - Masterkey 7
+* Keygen 1 (1.0.0 - 2.3.0) - Masterkey 0
+* Keygen 2 (3.0.0)         - Masterkey 1
+* Keygen 3 (3.0.1 - 3.0.2) - Masterkey 2
+* Keygen 4 (4.0.0 - 4.1.0) - Masterkey 3
+* Keygen 5 (5.0.0 - 5.1.0) - Masterkey 4
+* Keygen 6 (6.0.0 - 6.1.0) - Masterkey 5
+* Keygen 7 (6.2.0)         - Masterkey 6
+* Keygen 8 (7.0.0 - 7.0.1) - Masterkey 7
 
 ## Enable Beta Build :
 If this is in enabled then the program will check for new version of the application on startup and include beta builds, these contain the newest features but may contain some minor bugs. This is enabled by default.

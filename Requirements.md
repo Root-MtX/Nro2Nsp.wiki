@@ -1,7 +1,12 @@
 # Requirements: 
 
 ## Switch Keys File:
-a key file (keys.dat, prod.keys, keys.txt) is required to build the nsp. This file is to added to the ./Nro2Nsp/Resoures/ folder, or added to "DriveLetter":/Users/"username"/AppData/Roaming/Nro2Nsp/", or defined in the "Custom Key Path" within the settings menu. The order of priority for loading keys file is:
+a key file (keys.dat, prod.keys, keys.txt) is required to build the nsp. This file is to added to eiher
+* ./Nro2Nsp/Resoures/ folder, or to 
+* "DriveLetter":/Users/"username"/AppData/Roaming/Nro2Nsp/", or 
+* defined in the "Custom Key Path" within the settings menu. 
+
+The order of priority for loading keys file is:
 1.Resources folder
 2. Declared Custom Key path from settings
 3. Appdata folder
@@ -24,6 +29,7 @@ Key Generation List:
 ```
 
 ## Windows Users:
-- [.NetFramework](https://www.microsoft.com/en-ca/download/details.aspx?id=49981) - For Windows
+- [.NetFramework](https://www.microsoft.com/en-ca/download/details.aspx?id=49981) - Usually installed by default
 
-- [Mono](https://www.mono-project.com/) - for Mac or Linux 
+## Mac/Linux Users
+- [Mono](https://www.mono-project.com/)

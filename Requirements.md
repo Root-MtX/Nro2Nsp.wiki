@@ -1,7 +1,7 @@
 # Requirements: 
 
 ## Switch Keys File:
-a key file (keys.dat, prod.keys, keys.txt) is required to build the nsp. This file is to added to eiher
+a key file (keys.dat, prod.keys, keys.txt) is required to build the nsp. This file is to added to either
 * ./Nro2Nsp/Resoures/ folder, or to 
 * "DriveLetter":/Users/"username"/AppData/Roaming/Nro2Nsp/", or 
 * defined in the "Custom Key Path" within the settings menu. 
@@ -12,7 +12,7 @@ The order of priority for loading keys file is:
 3. Appdata folder
 
 The required keys are:
-* master_key_0X - X is dependent on what Key Generation is set (See key generation chart below)
+* master_key_0X - X is dependent on what Key Generation is set in Settings Menu (See key generation chart below)
 * header_key
 * key_area_key_application_source
 

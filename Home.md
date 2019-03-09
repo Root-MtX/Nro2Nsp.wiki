@@ -8,7 +8,7 @@
 
 # Getting Started
 ## Requirements: 
-There is a couple small requirements to use this application, see [here](https://github.com/Root-MtX/Nro2Nsp/wiki/Requirements)to get it all setup!
+There is a couple small requirements to use this application, see [here](https://github.com/Root-MtX/Nro2Nsp/wiki/Requirements) to get it all setup!
 
 ## Special notes:
 There's a couple of special things to note , see [here](https://github.com/Root-MtX/Nro2Nsp/wiki/Special-Notes) to learn more!

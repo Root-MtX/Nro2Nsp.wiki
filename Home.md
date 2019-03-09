@@ -23,10 +23,7 @@ If for some reason you run into any issues, Please check [here](https://github.c
 In the Resources folder there is a couple .xml files.The main ones for the end users are cores.xml and paths.xml. Check [this](https://github.com/Root-MtX/Nro2Nsp/wiki/Xml-Editing) out for information on editing these to your needs.
 
 ## Settings:
-- Preset Author: Set the default Author, to speed things up if using the same one
-- Rolling Title Id: Set the base Title Id and after each build it'll increase by 1
-- Perserve Data: Saves exefs, contol, and nca data in ./RawData folder
-- Old Style Title Id: Use old style title key format "05XXXXXXXXXXXXXX"
+Check [this](https://github.com/Root-MtX/Nro2Nsp/wiki/Settings) out for information about configurable settings!
 
 ## Credits: 
 Big Shout out to [these](https://github.com/Root-MtX/Nro2Nsp/wiki/Credits) special people for all the help and support! 	

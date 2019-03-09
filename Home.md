@@ -3,7 +3,7 @@
     <b> This is an easy to use nsp builder that will make rediction nsps or Retroarch Forwarders out of Nros</b><br>
 </p>
 <p align="center"> 
-<img src="https://github.com/Root-MtX/Nro2Nsp/blob/master/Images/mainScreen.png">
+<img src="https://github.com/Root-MtX/Nro2Nsp/blob/master/Images/mainScreen.JPG?raw=true">
 </p>
 
 # Getting Started

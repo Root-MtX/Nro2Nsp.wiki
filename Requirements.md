@@ -49,7 +49,7 @@ You can grab the latest es, and fs patches for Atmoshpere from [here](https://gi
 
 ### Title Installers:
 You will need a title installer to install the Nsp, there is a couple of different options to choose from and results may differ between users:
-1. Original [Tinfoil](https://github.com/Adubbz/Tinfoil) - Fast and easy to use, no longer being developed and does not work on 7.x.x or higher
+1. [Original Tinfoil](https://github.com/Adubbz/Tinfoil) - Fast and easy to use, no longer being developed and does not work on 7.x.x or higher
 2. [Dz/Tinfoil](http://tinfoil.io/) - More advanced title installer.
 3. [Goldleaf](https://github.com/XorTroll/Goldleaf) - Multitool installer, current releases do not support 7.x.x or newer but nightlies will work.
 4. [Lithium](http://tinfoil.io/) - Simpler and faster version of Dz/Tinfoil, easier for the end user.

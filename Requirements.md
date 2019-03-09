@@ -1,6 +1,8 @@
 # Requirements: 
 
-## Switch Keys File:
+## Computer side:
+
+# Switch Keys File:
 a key file (keys.dat, prod.keys, keys.txt) is required to build the nsp. This file is to added to either
 * ./Nro2Nsp/Resoures/ folder, or to 
 * "DriveLetter":/Users/"username"/AppData/Roaming/Nro2Nsp/", or 
@@ -28,8 +30,19 @@ Key Generation List:
 * Keygen 8 (7.0.0 - 7.0.1) - master_key_07
 ```
 
-## Windows Users:
+# Windows Users:
 - [.NetFramework](https://www.microsoft.com/en-ca/download/details.aspx?id=49981) - Usually installed by default
 
-## Mac/Linux Users
+# Mac/Linux Users
 - [Mono](https://www.mono-project.com/)
+
+## Switch Side:
+
+# Custom Firmware:
+Youll will need to be running a cfw in order to install these nsps, there is currently 3 cfw to choose from:
+1. [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) - requires es and fs patches see below)
+2. ReiNX (does not currently support 7.x.x and newer),
+3. Sxos (paid and does not currently support 7.x.x and newer)
+
+# Patches
+You can grab the latest es, and fs patches for Atmoshpere from [here](https://github.com/Root-MtX/Nro2Nsp/tree/master/Patches), copy the atmosphere folder to the root of your sdcard and overwrite any conflicts. These are required to install these custom Nsps. 

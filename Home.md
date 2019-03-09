@@ -16,8 +16,8 @@ There's a couple of special things to note , see [here](https://github.com/Root-
 ## How to run:
 Lets get down to the good stuff, i feel like its really easy but lets explain some things in [here](https://github.com/Root-MtX/Nro2Nsp/wiki/Use)!
 
-## Troubleshooting
-If for some reason you run into any issues, Please check [here](https://github.com/Root-MtX/Nro2Nsp/wiki/Troubleshooting) for common mistakes
+## Troubleshooting:
+If for some reason you run into any issues, please check [here](https://github.com/Root-MtX/Nro2Nsp/wiki/Troubleshooting) for common mistakes
 
 ## XML Editing:
 In the Resources folder there is a couple .xml files.The main ones for the end users are cores.xml and paths.xml. Check [this](https://github.com/Root-MtX/Nro2Nsp/wiki/Xml-Editing) out for information on editing these to your needs.

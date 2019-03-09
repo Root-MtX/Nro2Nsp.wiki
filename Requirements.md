@@ -40,9 +40,9 @@ Key Generation List:
 
 # Custom Firmware:
 Youll will need to be running a cfw in order to install these nsps, there is currently 3 cfw to choose from:
-1. [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) - requires es and fs patches see below)
-2. ReiNX (does not currently support 7.x.x and newer),
-3. Sxos (paid and does not currently support 7.x.x and newer)
+1. [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) - requires es and fs patches see below
+2. [ReiNX](https://reinx.guide/) - does not currently support 7.x.x and newer
+3. [Sxos](https://sx.xecuter.com/) - requires paid license and does not currently support 7.x.x and newer
 
 # Patches
 You can grab the latest es, and fs patches for Atmoshpere from [here](https://github.com/Root-MtX/Nro2Nsp/tree/master/Patches), copy the atmosphere folder to the root of your sdcard and overwrite any conflicts. These are required to install these custom Nsps. 

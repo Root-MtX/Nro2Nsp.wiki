@@ -1,5 +1,3 @@
-# Requirements: 
-
 ## Computer side:
 
 ### Switch Keys File:
@@ -54,3 +52,5 @@ You will need a title installer to install the Nsp, there is a couple of differe
 3. [Goldleaf](https://github.com/XorTroll/Goldleaf) - Multitool installer, current releases do not support 7.x.x or newer but nightlies will work.
 4. [Lithium](http://tinfoil.io/) - Simpler and faster version of Dz/Tinfoil, easier for the end user.
 5. [SxInstaller](https://sx.xecuter.com/) - Sxos cfw verison of the installer, will require sxos cfw to use.
+
+## You are now ready to [next step](https://github.com/Root-MtX/Nro2Nsp/wiki/Use)

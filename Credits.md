@@ -6,4 +6,6 @@
 * "jakcron" for Nstool for extracting nro info https://github.com/jakcron/NNTools
 * The OG WarezNx Discord crew R.I.P
 * JAS, jnackmclain, Jafece for being logo masters and providing logos to use
-* chronoss, kevinbrew, jnackmclain, Jafece, and Broduskii for the icons in order to make an icon database
+* "chronoss", "kevinbrew", "jnackmclain", "Jafece", and "Broduskii" for the icons in order to make an icon database
+
+If im missing anything/anyone, please let me know so I can fix it!

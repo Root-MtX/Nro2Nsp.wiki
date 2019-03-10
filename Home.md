@@ -30,3 +30,6 @@ Big shout out to [these](https://github.com/Root-MtX/Nro2Nsp/wiki/Credits) speci
 
 ## Todo:
 See whats in store for features or things that need to be improved [here](https://github.com/Root-MtX/Nro2Nsp/wiki/Todo)
+
+## Discord: 
+Visit me on [Discord](https://discord.gg/yTSfphh) for the newest features and fastest support!

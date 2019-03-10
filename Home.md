@@ -3,7 +3,7 @@
     <b> This is an easy to use nsp builder that will make redirection Nsps or retroarch forwarders out of Nros</b><br>
 </p>
 <p align="center"> 
-<img src="https://github.com/Root-MtX/Nro2Nsp/blob/master/Images/mainScreen.JPG?raw=true">
+<img src="https://github.com/Root-MtX/Nro2Nsp/blob/master/Images/mainScreen.JPG?raw=true"  width="500" height="600">
 </p>
 
 # Getting Started

@@ -35,7 +35,7 @@ Now that you have you settings configured we will start at the top. We will refe
 ex: 
 ```
      AppName:  TestApp
-     Title Id: 05000F2300000000 *Must be 16 Characters long in hex form and start with 05*    
+     Title Id: 05000F2300000000    
      Made by:  MtX         	
      Version:  1.0.0
 ```

@@ -15,6 +15,8 @@ The required keys are:
 * master_key_0X - X is dependent on what Key Generation is set in Settings Menu (See key generation chart below)
 * header_key
 * key_area_key_application_source
+* aes_kek_generation_source 
+* aes_key_generation_source 
 
 ```
 Key Generation List:

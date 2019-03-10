@@ -1,9 +1,9 @@
 ## How to run:
 ### Windows 
-- Run Nro2Nsp.exe
+- Double click the Nro2Nsp.exe executable
 
 ### Mac/Linux 
-- Open terminal.app
+- Open terminal
 - cd to folder location
 
 ex:
@@ -15,7 +15,13 @@ cd Desktop/Nro2Nsp
 sudo mono --arch=32 ./Nro2Nsp.exe 
 ```
 - Linux users report that --arch=32 is not supported and not needed
+- Mono will take some time to build the first time, just be patient 
+
 ## Use:
+you have two options here, either standard forwarder or reatroarch forwarder 
+* Standard forwarders are for use with homebrew applications (.nros)
+* Retroarch forwarders are for use with retroarch game roms for losing through the retroarch emulator core. 
+
 ## Standard Nro Forwarder
 
 - Add you nsp details 

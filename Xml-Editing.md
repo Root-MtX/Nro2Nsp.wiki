@@ -27,8 +27,8 @@
 ```
 <details>
  <system>
-  <name>Nintendo 64</name> 
-  <path>/roms/N64/</path>
+  <name>Super Nintendo</name> 
+  <path>/roms/Snes/</path>
   <show>true</show>
  </system>
  <system>

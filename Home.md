@@ -26,7 +26,7 @@ In the Resources folder there is a couple .xml files.The main ones for the end u
 Check [this](https://github.com/Root-MtX/Nro2Nsp/wiki/Settings) out for information about configurable settings!
 
 ## Credits: 
-Big Shout out to [these](https://github.com/Root-MtX/Nro2Nsp/wiki/Credits) special people for all the help and support! 	
+Big shout out to [these](https://github.com/Root-MtX/Nro2Nsp/wiki/Credits) special people for all the help and support! 	
 
 ## Todo:
 See whats in store for features or things that need to be improved [here](https://github.com/Root-MtX/Nro2Nsp/wiki/Todo)

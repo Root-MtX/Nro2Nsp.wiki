@@ -22,7 +22,7 @@ sudo mono --arch=32 ./Nro2Nsp.exe
 <p align="center"> 
 <img src="https://github.com/Root-MtX/Nro2Nsp/blob/master/Images/mainScreen.JPG?raw=true">
 </p>
-You should now have the app launched and should be greeted like the image above. Check out the settings button on the lower right to configure  the settings to your needs. See [settings](google.ca) for information on what everything does.
+You should now have the app launched and should be greeted like the image above. Check out the settings button on the lower right to configure  the settings to your needs. See [Settings](https://github.com/Root-MtX/Nro2Nsp/wiki/Settings) for information on what everything does.
 
 Now that you have you settings configured we will start at the top. We will refer to the top as the "Meta Information" which consists of.
 ## Meta information

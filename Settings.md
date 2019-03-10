@@ -1,6 +1,6 @@
   # Settings
 <p align="center"> 
-<img src="https://raw.githubusercontent.com/Root-MtX/Nro2Nsp/master/Images/Settings.JPG">
+<img src="https://raw.githubusercontent.com/Root-MtX/Nro2Nsp/master/Images/Settings.JPG"  width="500" height="400">
 </p>
 
 ## Preset Author:

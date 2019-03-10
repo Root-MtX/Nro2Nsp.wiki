@@ -4,4 +4,6 @@
 * "The-4n" for Hacbrewpack https://github.com/The-4n/hacBrewPack
 * "alexzzz9" for the hblauncher source and providing useful help
 * "jakcron" for Nstool for extracting nro info https://github.com/jakcron/NNTools
-* The OG WarezNx Discord crew
+* The OG WarezNx Discord crew R.I.P
+* JAS, jnackmclain, Jafece for being logo masters and providing logos to use
+* chronoss, kevinbrew, jnackmclain, Jafece, and Broduskii for the icons in order to make an icon database

@@ -36,6 +36,21 @@ Use this option to load your keys file from the location you define.
 ## Export Settings File :
 Clicking this will save all your defined settings to a Settings.xml, this can be loaded by placing it in the ./Resources/ folder and will overwrite other settings.
 
+## Theme Menu :
+Pretty self explanatory, this is just a basic theming tool for the app to change as youd like. Use the reset all button to revert to default.
+
+## Logo Menu :
+This menu lets you change the startup animation logo and gif on the switch when the application is lauched. Check out the "logo" folder in the "resources" folder for some amazing [community](https://github.com/Root-MtX/Nro2Nsp/wiki/Credits) logos. Theres a couple of basic options in here
+* No logo - Just shows a black screen with no startup animations
+* Set as default - If not checked the logos will only be used for this application cycle, if true these will be saved for all builds
+* Reset all - This just reverts everything back to the deaults
+
+The recommended sizes for these icons are:
+* Logo - 160x40 PNG
+* Animation - 256x80 PNG
+
+
+
 
 
 

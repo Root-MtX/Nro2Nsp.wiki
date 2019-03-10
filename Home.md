@@ -1,6 +1,6 @@
   # NRO2NSP
 <p align="center">
-    <b> This is an easy to use nsp builder that will make rediction nsps or Retroarch Forwarders out of Nros</b><br>
+    <b> This is an easy to use nsp builder that will make redirection Nsps or retroarch forwarders out of Nros</b><br>
 </p>
 <p align="center"> 
 <img src="https://github.com/Root-MtX/Nro2Nsp/blob/master/Images/mainScreen.JPG?raw=true">

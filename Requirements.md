@@ -6,7 +6,7 @@ a key file (keys.dat, prod.keys, keys.txt) is required to build the nsp. This fi
 * "DriveLetter":/Users/"username"/AppData/Roaming/Nro2Nsp/", or 
 * defined in the "Custom Key Path" within the settings menu. 
 
-You can use [Lockpick](https://github.com/shchmue/Lockpick) to get the keys or if google hard enough you may find them.
+**_You can use [Lockpick](https://github.com/shchmue/Lockpick) to get the keys or if google hard enough you may find them._**
 
 The order of priority for loading keys file is:
 1.Resources folder

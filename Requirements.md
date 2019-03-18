@@ -50,9 +50,9 @@ You can grab the latest es, and fs patches for Atmoshpere from [here](https://gi
 ### Title Installers:
 You will need a title installer to install the Nsp, there is a couple of different options to choose from and results may differ between users:
 1. [Original Tinfoil](https://github.com/Adubbz/Tinfoil) - Fast and easy to use, no longer being developed and does not work on 7.x.x or higher
-2. [Dz/Tinfoil](http://tinfoil.io/) - More advanced title installer.
+2. [Dz/Tinfoil](http://tinfoil.io/) - More advanced title installer, requires you to use the insall unsigned code option and input the [Konami](https://en.wikipedia.org/wiki/Konami_Code) code.
 3. [Goldleaf](https://github.com/XorTroll/Goldleaf) - Multitool installer, current releases do not support 7.x.x or newer but nightlies will work.
-4. [Lithium](http://tinfoil.io/) - Simpler and faster version of Dz/Tinfoil, easier for the end user.
+4. [Lithium](http://tinfoil.io/) - Simpler and faster version of Dz/Tinfoil, easier for the end user. Requires you to use the insall unsigned code option and input the [Konami](https://en.wikipedia.org/wiki/Konami_Code) code.
 5. [SxInstaller](https://sx.xecuter.com/) - Sxos cfw verison of the installer, will require sxos cfw to use.
 
 ## You are now ready to [next step](https://github.com/Root-MtX/Nro2Nsp/wiki/Use)

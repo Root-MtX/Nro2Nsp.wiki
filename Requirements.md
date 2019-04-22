@@ -29,7 +29,7 @@ Key Generation List:
 * Keygen 5 (5.0.0 - 5.1.0) - master_key_04
 * Keygen 6 (6.0.0 - 6.1.0) - master_key_05
 * Keygen 7 (6.2.0)         - master_key_06
-* Keygen 8 (7.0.0 - 7.0.1) - master_key_07
+* Keygen 8 (7.0.0 - 8.0.0) - master_key_07
 ```
 
 ### Windows Users:

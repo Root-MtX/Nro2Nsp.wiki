@@ -1,4 +1,5 @@
-## How to run:
+# Getting Started with Nro2Nsp
+After extracting the `.zip` file to a location on your computer....
 ### Windows:
 - Double click the Nro2Nsp.exe executable
 
@@ -17,22 +18,25 @@ sudo mono --arch=32 ./Nro2Nsp.exe
 - Linux users report that --arch=32 is not supported and not needed
 - Mono will take some time to build the first time, just be patient 
 
-## Use:
+# UI Overview:
 </p>
 <p align="center"> 
 <img src="https://github.com/Root-MtX/Nro2Nsp/blob/master/Images/mainScreen.JPG?raw=true">
 </p>
-You should now have the app launched and should be greeted like the image above. Check out the settings button on the lower right to configure  the settings to your needs. 
+You should now have the app launched and should be greeted with a window that looks like the screenshot above. 
 
-* See [Settings](https://github.com/Root-MtX/Nro2Nsp/wiki/Settings) for information on what everything does.
+* Check out the settings button on the lower right to configure the settings to your needs. See [Settings](https://github.com/Root-MtX/Nro2Nsp/wiki/Settings) for a breakdown on the available options.
 
-Now that you have you settings configured we will start at the top. We will refer to the top as the "Meta Information" which consists of.
-## Meta information
-* App Name - The Name that youd like displayed for the app.
-* Title Id - This is the application id and needs to be different per each application with the format of 05XXXXXXXXXX0000
-* Author - Fill this in with the name of the author 
-* Version - Fill this with what you want the version to show
-* Icon - This will be what you see on the switch, see below for format options
+## Main App Window
+
+| Field/Option | Purpose                                                                                                       |
+| ------------ | ------------------------------------------------------------------------------------------------------------- |
+| App Name     | The Name that youd like displayed for the app.                                                                |
+| Title Id     | This is the application id and needs to be different per each application with the format of 05XXXXXXXXXX0000 |
+| Author       | Fill this in with the name of the author                                                                      |
+| Version      | Fill this with what you want the version to show                                                              |
+| Icon Box     | This will be what you see on the switch, see below for format options                                         |
+
 
 ex: 
 ```
@@ -42,19 +46,28 @@ ex:
      Version:  1.0.0
 ```
 
-### Icons
+## Icons
 * Above the icon you will see "Icon Database" this will link you to a github folder of icons from the [community](https://github.com/Root-MtX/Nro2Nsp/wiki/Credits)
-* To import your own click the icon box and select the icon, you can even load an .nro from here to extract the icon from there
-
-Icons will need to be 256x256 .jpg/.jpeg images, the app will convert them if needed but can cause some quality loss. If youd like to avoid conversion then make sure its that format.
+* To import your own click the icon box and select the icon
+     * Supports 256x256 `.jpg`
+     * Other popular formats and resolutions will be converted automatically, but can cause image degradation. 
+     * You can even load an existing `.nro` to to use that apps icon
   
 ## Forwarding Section 
-you have two options here, either standard forwarder or retroarch forwarder 
-* Standard forwarders are for use with homebrew applications (.nros)
-* Retroarch forwarders are for use with retroarch game roms for losing through the retroarch emulator core. 
+There are 2 different types of forwarders:
+
+| Field/Option           | Purpose                                                                            |
+| ---------------------- | ---------------------------------------------------------------------------------- |
+| Standard Nro Forwarder | for use with homebrew applications                                                 |
+| Title Id               | for use with retroarch game roms for using through the retroarch emulator core.    |
 
 ### Standard Nro Forwarder
-You'll be procided with have two choices for paths, sdmc, or romfs. Please note that paths must be exact (case sensitive) and will throw a system error if theres no mathing .nro/rom
+
+There are two different options here that require typing out the full path to the `/nro` file location on the SD card. For example:
+
+```/switch/my_homebrew.nro```
+
+Note: Paths must be exact (case sensitive) and will throw a system error if theres no mathing .nro/rom
 
 * sdmc: - For loading an nro from an sd path, Nsp does not contain the nro, it only points to it. 
 ex: 
@@ -86,4 +99,5 @@ sdmc:  /roms/Snes/Super Mario World.smc
 
 * Click the compile Button
 * Wait for compiling to finish
+
 If successful then the NSP should be built in the ./Nro2Nsp folder as Appname_[TitleId].nsp, if the build failed please see [Troubleshooting](https://github.com/Root-MtX/Nro2Nsp/wiki/Troubleshooting) for help.
